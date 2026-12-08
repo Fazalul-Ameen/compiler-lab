@@ -22,7 +22,7 @@ void match(char ch);
 
 void match(char ch){
     if(input[pos]==ch){
-        printf("%d\t%s\t\tMatch %c\n",++step,input+pos,ch);
+        printf("%d\t%s\t\tMatch %c\n ",++step,input+pos,ch);
         pos++;
     }else{
         printf("String rejected.\n");
